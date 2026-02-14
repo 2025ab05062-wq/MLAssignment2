@@ -108,7 +108,7 @@ ml_assignment_2/
 ## 8. How to Run the Project Locally
 
 1. Clone the repository:
-   git clone <your-repo-link>
+   git clone https://github.com/2025ab05062-wq/MLAssignment2.git
 
 2. Navigate to project folder:
    cd ml_assignment_2
